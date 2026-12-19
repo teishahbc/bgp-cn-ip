@@ -1,6 +1,6 @@
 # IPv4 CIDRs for ASNs 4134, 4808, 4812, 4837, 9808, 56040
 # Data sourced from bgp.tools (https://bgp.tools/table.txt)
-# Last updated: 2026-12-18T20:54:50.640817Z
+# Last updated: 2026-12-19T20:00:25.638787Z
 # WARNING: ASN Geo-location is not always precise. This list is based on ASN registration only.
 #-----------------------------------------------------------
 1.119.178.0/23
@@ -1926,7 +1926,6 @@
 111.48.0.0/16
 111.48.10.0/24
 111.48.100.0/24
-111.48.101.0/24
 111.48.102.0/24
 111.48.103.0/24
 111.48.104.0/24
